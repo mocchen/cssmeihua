@@ -49,3 +49,5 @@ payload:
   # —— private 未覆盖的路由器域名 ——
   - 'DOMAIN-SUFFIX,p.to'
   - 'DOMAIN-SUFFIX,wifi.cmcc'
+  # —— telegram api ——
+  - 'DOMAIN,api.telegram.org'
